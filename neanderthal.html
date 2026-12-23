@@ -182,6 +182,26 @@ td b{color:var(--ink)}
 .concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
 .concept p b{color:var(--ink)}
 
+/* Profile intro */
+.profile-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch;margin-top:6px}
+.profile-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px}
+.profile-card h3{font-family:var(--serif);font-size:18px;margin-bottom:10px}
+.profile-card p{font-size:13px;color:var(--sub);line-height:1.8;margin-bottom:10px}
+.profile-card p:last-child{margin-bottom:0}
+.profile-card b{color:var(--ink)}
+.src-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.src-line .tag{font-size:10.5px}
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 16px 12px}
+.schematic h4{font-size:13.5px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:8px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:8px;line-height:1.55}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 15px}
+.fact .fl{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px;margin-bottom:5px}
+.fact .fv{font-family:var(--serif);font-size:17px;font-weight:800;color:var(--umber);line-height:1.3}
+.fact .fd{font-size:11.5px;color:var(--sub);line-height:1.55;margin-top:4px}
+
 /* Cross-link banner */
 .booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
 .blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
@@ -216,7 +236,7 @@ td b{color:var(--ink)}
   .hero,.sec,.part,.foot{padding-left:28px;padding-right:28px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .part-head{flex-direction:column;gap:12px}
-  .chapters,.chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .chapters,.chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts,.profile-hero,.fact-grid{grid-template-columns:1fr}
   .sec h2{font-size:24px}
   .flow-tag{flex:0 0 92px}
   .flow-arrow{margin-left:100px}
@@ -237,6 +257,7 @@ td b{color:var(--ink)}
   <nav class="nav">
     <div class="nav-lbl">导览</div>
     <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#who" data-t="who"><span class="num">识</span>认识尼安德特人</a>
     <a href="#prologue" data-t="prologue"><span class="num">序</span>缘起：木乃伊与分子</a>
     <a href="#stage1" data-t="stage1"><span class="num">Ⅰ</span>受挫与转向</a>
     <a href="#stage2" data-t="stage2"><span class="num">Ⅱ</span>启动基因组计划</a>
@@ -303,6 +324,103 @@ td b{color:var(--ink)}
     <div class="stat"><div class="v">2022</div><div class="l">诺贝尔生理学或医学奖</div></div>
   </div>
   <p style="font-size:11.8px;color:var(--muted);margin-top:12px">口径说明：书中 2010 年论文初估「非洲外现代人约 2% 基因来自尼安德特人」；后续更大样本研究给出约 <b>1%–4%</b>（欧亚大陆不同人群有差异），本页以更新后的区间为准并标注差别。美拉尼西亚等地的丹尼索瓦人成分约 4%–6%。数字均为群体均值，非个体定值。</p>
+</section>
+
+<!-- WHO: 认识尼安德特人 -->
+<section class="sec" id="who">
+  <div class="sec-h"><span class="k">识</span><h2>认识尼安德特人 · 他们究竟是谁</h2></div>
+  <p class="sec-sub">帕博这本书是「如何读出古 DNA」的科研回忆录，本身并不系统介绍尼安德特人的样貌与生活。这一节把主角单独拎出来做一份立体画像，并<b>逐条标明出处边界</b>：<span class="tag u">书内</span> 为帕博书中直接给出或由其一手基因组实证的结论，<span class="tag s">书外</span> 为体质人类学、考古学与后续古基因组研究的通行补充。</p>
+
+  <div class="profile-hero">
+    <div class="profile-card">
+      <h3>一句话定义</h3>
+      <p><b>尼安德特人（Neanderthals，学名 <i>Homo neanderthalensis</i>）</b>是更新世晚期生活于欧洲、西亚至中亚的一支古人类，与智人（<i>Homo sapiens</i>）是<b>姐妹支系</b>而非直系祖先。</p>
+      <p>他们约在 <b>40 万年前</b>与智人支系分道扬镳，演化出适应欧亚寒冷气候的粗壮体格与较大脑容量，发展出成熟的石器技术、用火与复杂的照料行为；约 <b>4 万年前</b>作为独立种群消失，但并未彻底灭绝——<b>非洲以外的现代人基因组中仍保留约 1%–4% 来自他们的 DNA</b>。</p>
+      <p>也因此，今天谈「尼安德特人」要同时守住两句话：<b>作为一个独立人群，他们已经不在了；作为一段基因，他们仍活在我们身体里。</b></p>
+      <div class="src-line">
+        <span class="tag u">书内 · 姐妹支系／1%–4% 基因／约 4 万年前消失</span>
+        <span class="tag s">书外 · 40 万年前分化／适应寒冷／行为细节</span>
+      </div>
+    </div>
+    <div class="schematic">
+      <h4>人属近 40 万年的三支关系</h4>
+      <div class="cs">智人 · 尼安德特人 · 丹尼索瓦人的分化与基因交流（概念示意）</div>
+      <svg viewBox="0 0 460 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="智人、尼安德特人与丹尼索瓦人分化及基因交流示意图">
+        <rect x="0" y="0" width="460" height="250" fill="#FAF8F4"/>
+        <!-- time grid -->
+        <line x1="46" y1="34" x2="46" y2="214" stroke="#D8D0C4" stroke-width="1.2"/>
+        <line x1="46" y1="214" x2="440" y2="214" stroke="#D8D0C4" stroke-width="1.2"/>
+        <text x="46" y="232" font-size="10" fill="#8B918B" text-anchor="middle">40万年前</text>
+        <text x="243" y="232" font-size="10" fill="#8B918B" text-anchor="middle">~5–7万年前</text>
+        <text x="440" y="232" font-size="10" fill="#8B918B" text-anchor="middle">今天</text>
+        <line x1="243" y1="34" x2="243" y2="214" stroke="#E6E0D6" stroke-width="1" stroke-dasharray="3 3"/>
+        <!-- ancestor node -->
+        <circle cx="52" cy="124" r="5" fill="#6E4A33"/>
+        <text x="62" y="118" font-size="10" fill="#5C625D">共同祖先</text>
+        <!-- branches -->
+        <path d="M52 124 C 120 124, 140 56, 220 56 L 440 56" stroke="#2D6A6A" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M52 124 C 120 124, 140 126, 220 126 L 380 126" stroke="#6E4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M52 124 C 120 124, 140 196, 220 196 L 380 196" stroke="#A97B3F" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <text x="440" y="60" font-size="11" font-weight="700" fill="#2D6A6A" text-anchor="end">智人</text>
+        <text x="380" y="115" font-size="11" font-weight="700" fill="#6E4A33" text-anchor="end">尼安德特人</text>
+        <text x="380" y="185" font-size="11" font-weight="700" fill="#A97B3F" text-anchor="end">丹尼索瓦人</text>
+        <!-- gene flow arrows -->
+        <path d="M300 126 C 285 100, 275 80, 262 61" stroke="#B34032" stroke-width="1.8" fill="none" stroke-dasharray="4 2"/>
+        <polygon points="262,61 269,68 258,69" fill="#B34032"/>
+        <path d="M300 196 C 290 130, 280 95, 266 62" stroke="#B34032" stroke-width="1.4" fill="none" stroke-dasharray="4 2" opacity=".7"/>
+        <polygon points="266,62 272,69 261,71" fill="#B34032" opacity=".7"/>
+        <rect x="296" y="84" width="132" height="34" rx="6" fill="#F8EAE7" stroke="#E5B4AC" stroke-width="1"/>
+        <text x="362" y="99" font-size="9.5" fill="#B34032" text-anchor="middle" font-weight="700">基因流动（混血）</text>
+        <text x="362" y="111" font-size="8.5" fill="#B34032" text-anchor="middle">欧亚人 ~1–4% · 美拉尼西亚 ~4–6%</text>
+      </svg>
+      <div class="note">示意图，非严格按年代比例；时间节点为学界通行估计。尼安德特人与丹尼索瓦人为姐妹群，二者均与现代人发生过基因交流。</div>
+    </div>
+  </div>
+
+  <div class="fact-grid">
+    <div class="fact"><div class="fl">生存年代</div><div class="fv">约 40 万 – 4 万年前</div><div class="fd">更新世中晚期；最晚遗存约 3–4 万年前</div></div>
+    <div class="fact"><div class="fl">地理分布</div><div class="fv">欧洲 · 西亚 · 中亚</div><div class="fd">西起伊比利亚、不列颠，东至西伯利亚南部与阿尔泰；未进入撒哈拉以南非洲</div></div>
+    <div class="fact"><div class="fl">脑容量</div><div class="fv">约 1200–1750 cc</div><div class="fd">均值约 1500+ cc，略大于现代人均值；主因体型更大，不等同「更聪明」</div></div>
+    <div class="fact"><div class="fl">体型</div><div class="fv">矮壮结实 · 约 160–170 cm</div><div class="fd">短肢、宽胸、粗壮骨骼，典型的寒冷气候适应（伯格曼／艾伦法则）</div></div>
+    <div class="fact"><div class="fl">命名由来</div><div class="fv">1856 · 德国尼安德河谷</div><div class="fd">Feldhofer 采石场出土头盖骨，1864 年正式定名 <i>H. neanderthalensis</i></div></div>
+    <div class="fact"><div class="fl">与现代人关系</div><div class="fv">姐妹支系 · 有混血</div><div class="fd">非直系祖先；约 5–7 万年前相遇并基因交流，留存 1%–4%</div></div>
+  </div>
+  <p style="font-size:11.6px;color:var(--muted);margin-top:11px">出处：<span class="tag u">书内</span> 姐妹支系、约 4 万年前消失、1%–4% 基因、5–7 万年前相遇；<span class="tag s">书外</span> 年代区间、分布、脑容量与体型数据、命名史为体质人类学与考古学通行结论，具体数值随新化石与测年方法持续修订。</p>
+
+  <div class="grid2" style="margin-top:20px">
+    <div class="card"><h3>体质特征 · 为寒冷而生</h3><ul>
+      <li><b>颅面</b>：低长颅骨、突出的眉脊、前突的中面部、宽而大的鼻腔（可能用于加温加湿冷空气），下颌无明显颏隆突。</li>
+      <li><b>体格</b>：四肢相对较短、躯干宽厚、骨壁粗壮，利于在冰期减少散热；男女体型差异较现代人小。</li>
+      <li><b>脑</b>：绝对脑容量大于现代人均值，但相对体重比例相近；脑形态与现代人不同，尤其顶叶与枕叶区域。</li>
+      <li><b>基因线索</b><span class="tag u" style="margin-left:4px">书内</span>：与智人在<b>调控、神经发育、语言相关基因</b>上有若干差异，但远非「截然的鸿沟」；部分免疫、皮肤相关基因被现代人保留。</li>
+    </ul></div>
+    <div class="card"><h3>行为与文化 · 远不止「野蛮人」</h3><ul>
+      <li><b>石器</b>：以<b>莫斯特（Mousterian）</b>工具组合为代表，熟练运用勒瓦娄哇预制石核技术，刃部经精细修整。</li>
+      <li><b>用火与狩猎</b>：普遍用火，猎取猛犸、披毛犀、野牛等大型动物，也加工兽皮、骨器（如刮削器、骨锥）。</li>
+      <li><b>照料与埋葬</b><span class="tag s" style="margin-left:4px">书外</span>：多处遗址发现重伤／重病个体长期存活的证据，以及疑似有意识埋葬与赭石、装饰品的使用，提示同情心与象征行为。</li>
+      <li><b>语言能力</b>：具备与现代人相近的<b>舌骨</b>与听觉相关基因；<i>FOXP2</i> 编码区与智人相同，但是否具备完整现代语言仍存争论。</li>
+    </ul></div>
+  </div>
+
+  <div class="tbl-wrap" style="margin-top:18px"><table>
+    <tr><th>对照维度</th><th>尼安德特人</th><th>智人（现代人）</th><th>出处</th></tr>
+    <tr><td><b>分类</b></td><td><i>Homo neanderthalensis</i>（或作智人亚种，存在分类争议）</td><td><i>Homo sapiens</i></td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>出现时间</b></td><td>约 40 万年前</td><td>约 30 万年前（最早化石）</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>脑容量</b></td><td>约 1200–1750 cc（均值更高）</td><td>约 1300–1450 cc</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>体质</b></td><td>矮壮、短肢、粗骨、大鼻腔、突眉脊</td><td>相对纤细、长肢、圆颅、颏部明显</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>主要石器</b></td><td>莫斯特文化（勒瓦娄哇技术）</td><td>旧石器晚期及之后多样技术</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>分布</b></td><td>欧洲、西亚、中亚；约 4 万年前作为独立种群消失</td><td>起源非洲，扩散全球并延续至今</td><td><span class="tag u">书内</span>／<span class="tag s">书外</span></td></tr>
+    <tr><td><b>相互关系</b></td><td colspan="2">姐妹支系，约 5–7 万年前在欧亚相遇并混血；非洲外现代人含约 1%–4% 尼安德特人基因</td><td><span class="tag u">书内</span></td></tr>
+  </table></div>
+
+  <div class="concepts" style="margin-top:18px">
+    <div class="concept"><div class="ct">为什么叫「尼安德特人」？</div><p>得名于 1856 年化石出土地——德国杜塞尔多夫附近的<b>尼安德河谷（Neandertal）</b>。它其实是<b>第一个被科学辨认的灭绝古人类</b>，比达尔文《物种起源》出版还早三年，一度动摇「人类独一无二」的观念。</p></div>
+    <div class="concept"><div class="ct">「灭绝」与「未灭绝」不矛盾</div><p>作为一个<b>独立种群／物种</b>，尼安德特人约 3–4 万年前消失；但通过混血，其部分基因融入现代人并延续至今。帕博书中把它表述为「他们并没有完全消失」<span class="tag u" style="margin-left:4px">书内</span>。</p></div>
+    <div class="concept"><div class="ct">「笨拙洞穴野人」是怎么来的？</div><p>19 世纪那具最早标本来自一位年老、伤残的个体，被复原成驼背粗野的形象；加上「低等种族」的时代偏见，固化了流行文化里的刻板印象。此后大量化石与基因组证据表明，他们<b>远比这个形象复杂</b>。</p></div>
+    <div class="concept"><div class="ct">他们为何消失？</div><p>无单一结论，主流假说包括<b>气候剧烈波动</b>导致栖息地破碎、与涌入的智人<b>竞争资源</b>，以及被智人<b>同化吸收</b>（混血本身就是一种「消失」方式）。帕博倾向把基因证据与这几种机制并置，而不下武断定论。</p></div>
+  </div>
+
+  <p style="font-size:11.8px;color:var(--muted);margin-top:16px">出处边界说明：本节的<b>混血实证、姐妹支系、1%–4% 比例、约 4 万年前作为独立人群消失、调控／神经发育／语言相关基因差异</b>均来自帕博团队一手研究（<span class="tag u">书内</span>）；<b>40 万年前分化、脑容量与体型区间、莫斯特文化、照料／埋葬／象征行为、灭绝假说</b>为考古学、体质人类学与后续研究的补充（<span class="tag s">书外</span>），其中行为与年代细节随新发现持续更新，宜作「当前通行认识」而非定论。本节不替代原著，也不把书外推测冒充帕博原话。</p>
 </section>
 
 <!-- PROLOGUE -->
