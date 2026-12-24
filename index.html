@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>人类大历史 · 六书精读合集</title>
-<meta name="description" content="贾雷德·戴蒙德《第三种黑猩猩》《枪炮、病菌与钢铁》、尤瓦尔·赫拉利《人类简史》《未来简史》《今日简史》与斯万特·帕博《尼安德特人》的结构化精读总览：三位作者视角、六书对照、分页深读。">
+<title>人类大历史 · 七书精读合集</title>
+<meta name="description" content="贾雷德·戴蒙德《第三种黑猩猩》《枪炮、病菌与钢铁》、尤瓦尔·赫拉利《人类简史》《未来简史》《今日简史》、斯万特·帕博《尼安德特人》与理查德·道金斯《自私的基因》的结构化精读总览：四位作者视角、七书对照、分页深读。">
 <style>
 :root{
   --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
@@ -18,6 +18,8 @@
   --slate:#4B5B6B; --slate-soft:#EAEFF3;
   --umber:#6E4A33; --umber-soft:#F3ECE5;
   --amber:#A97B3F; --amber-soft:#F8F1E4;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --violet:#7B5AA6; --violet-soft:#EFEAF7;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 10px 30px rgba(31,36,33,.06);
@@ -71,6 +73,12 @@ a{color:inherit;text-decoration:none}
 .book.b4 .book-band{background:linear-gradient(90deg,var(--indigo),var(--slate))}
 .book.b5 .book-band{background:linear-gradient(90deg,var(--moss),var(--teal))}
 .book.b6 .book-band{background:linear-gradient(90deg,var(--umber),var(--amber))}
+.book.b7 .book-band{background:linear-gradient(90deg,var(--plum),var(--indigo))}
+.book.b7{grid-column:1/-1}
+.book.b7 .book-in{display:flex;align-items:center;gap:24px;padding:20px 22px}
+.book.b7 .book-top{flex:0 0 270px;margin-bottom:0;gap:14px}
+.book.b7 .book-cover{width:64px;height:92px;flex:0 0 64px}
+.book.b7 .book-main{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:0 26px;align-items:center}
 .book-in{padding:20px 17px 18px;display:flex;flex-direction:column;flex:1}
 .book-top{display:flex;align-items:flex-start;gap:11px;margin-bottom:14px}
 .book-cover{width:56px;height:80px;border-radius:4px;flex:0 0 56px;overflow:hidden;box-shadow:0 4px 14px rgba(31,36,33,.22);background:#EDE7DC}
@@ -82,6 +90,7 @@ a{color:inherit;text-decoration:none}
 .book.b4 .book-tag{background:var(--indigo-soft);color:var(--indigo)}
 .book.b5 .book-tag{background:var(--moss-soft);color:var(--moss)}
 .book.b6 .book-tag{background:var(--umber-soft);color:var(--umber)}
+.book.b7 .book-tag{background:var(--plum-soft);color:var(--plum)}
 .book h3{font-family:var(--serif);font-size:18px;font-weight:800;line-height:1.3}
 .book .sub{font-size:11px;color:var(--muted);margin-top:4px}
 .book .one{font-size:12.4px;color:var(--sub);line-height:1.72;margin:12px 0}
@@ -90,7 +99,7 @@ a{color:inherit;text-decoration:none}
 .bs{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 4px;text-align:center}
 .bs .v{font-family:var(--serif);font-size:14.5px;font-weight:800}
 .book.b1 .bs .v{color:var(--ochre)}.book.b2 .bs .v{color:var(--teal)}.book.b3 .bs .v{color:var(--red)}
-.book.b4 .bs .v{color:var(--indigo)}.book.b5 .bs .v{color:var(--moss)}.book.b6 .bs .v{color:var(--umber)}
+.book.b4 .bs .v{color:var(--indigo)}.book.b5 .bs .v{color:var(--moss)}.book.b6 .bs .v{color:var(--umber)}.book.b7 .bs .v{color:var(--plum)}
 .bs .l{font-size:9.5px;color:var(--muted);margin-top:2px;line-height:1.3}
 .book-points{list-style:none;margin-bottom:18px}
 .book-points li{position:relative;padding-left:13px;font-size:11.6px;color:var(--sub);margin-bottom:6px;line-height:1.55}
@@ -100,6 +109,7 @@ a{color:inherit;text-decoration:none}
 .book.b4 .book-points li:before{background:var(--indigo)}
 .book.b5 .book-points li:before{background:var(--moss)}
 .book.b6 .book-points li:before{background:var(--umber)}
+.book.b7 .book-points li:before{background:var(--plum)}
 .book-points li b{color:var(--ink)}
 .book-cta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding:11px 12px;border-radius:9px;font-size:12px;font-weight:700;transition:.15s}
 .book.b1 .book-cta{background:var(--ochre);color:#fff}
@@ -108,6 +118,7 @@ a{color:inherit;text-decoration:none}
 .book.b4 .book-cta{background:var(--indigo);color:#fff}
 .book.b5 .book-cta{background:var(--moss);color:#fff}
 .book.b6 .book-cta{background:var(--umber);color:#fff}
+.book.b7 .book-cta{background:var(--plum);color:#fff}
 .book:hover .book-cta{filter:brightness(1.08)}
 .book-cta .ar{font-size:15px}
 
@@ -116,13 +127,13 @@ a{color:inherit;text-decoration:none}
 table{width:100%;border-collapse:collapse;font-size:12.6px;min-width:960px}
 th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.65}
 th{background:#F6F3ED;font-size:11.8px;color:var(--ink);font-weight:700}
-th.c1{color:var(--ochre)}th.c2{color:var(--teal)}th.c3{color:var(--red)}th.c4{color:var(--indigo)}th.c5{color:var(--moss)}th.c6{color:var(--umber)}
+th.c1{color:var(--ochre)}th.c2{color:var(--teal)}th.c3{color:var(--red)}th.c4{color:var(--indigo)}th.c5{color:var(--moss)}th.c6{color:var(--umber)}th.c7{color:var(--plum)}
 tr:last-child td{border-bottom:none}
 td:first-child{font-weight:700;color:var(--ink);white-space:nowrap;width:110px}
 td b{color:var(--ink)}
 
 /* Relation flow */
-.rel{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:22px}
+.rel{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:22px}
 .rel-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 15px 14px;position:relative}
 .rel-card .rn{font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.8px;color:var(--muted);margin-bottom:7px;line-height:1.4}
 .rel-card h4{font-family:var(--serif);font-size:14.5px;margin-bottom:6px}
@@ -134,6 +145,7 @@ td b{color:var(--ink)}
 .rel-card.d{border-top:3px solid var(--indigo)}
 .rel-card.e{border-top:3px solid var(--moss)}
 .rel-card.f{border-top:3px solid var(--umber)}
+.rel-card.g{border-top:3px solid var(--plum)}
 
 /* Timeline */
 .tl{position:relative;margin-top:6px}
@@ -157,6 +169,7 @@ td b{color:var(--ink)}
 .tl-item.c4{color:var(--indigo)}.tl-item.c4 .tl-src{background:var(--indigo-soft);color:var(--indigo)}
 .tl-item.c5{color:var(--moss)}.tl-item.c5 .tl-src{background:var(--moss-soft);color:var(--moss)}
 .tl-item.c6{color:var(--umber)}.tl-item.c6 .tl-src{background:var(--umber-soft);color:var(--umber)}
+.tl-item.c7{color:var(--plum)}.tl-item.c7 .tl-src{background:var(--plum-soft);color:var(--plum)}
 .tl-note{margin-top:18px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12.4px;color:var(--sub);line-height:1.8}
 .tl-note b{color:var(--ink)}
 .tl-key{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:11.5px;color:var(--muted)}
@@ -217,6 +230,7 @@ td b{color:var(--ink)}
 .bk.hi4{background:var(--indigo);border-color:var(--indigo);color:#fff;font-weight:700}
 .bk.hi5{background:var(--moss);border-color:var(--moss);color:#fff;font-weight:700}
 .bk.hi6{background:var(--umber);border-color:var(--umber);color:#fff;font-weight:700}
+.bk.hi7{background:var(--plum);border-color:var(--plum);color:#fff;font-weight:700}
 .bk .y{opacity:.7;font-size:11px;margin-left:4px}
 /* Harari wide portrait + cover inset */
 .harari-visual{display:flex;flex-direction:column;gap:12px}
@@ -247,6 +261,10 @@ td b{color:var(--ink)}
   .books{grid-template-columns:1fr}
   .rel{grid-template-columns:1fr}
   .author-hero{grid-template-columns:1fr}
+  .book.b7{grid-column:auto}
+  .book.b7 .book-in{flex-direction:column;align-items:stretch}
+  .book.b7 .book-top{flex:none}
+  .book.b7 .book-main{grid-template-columns:1fr;gap:0}
 }
 @media(max-width:900px){
   .wrap{padding:0 22px 70px}
@@ -268,12 +286,13 @@ td b{color:var(--ink)}
 <div class="wrap">
 
   <div class="topbar">
-    <div class="brand"><div class="brand-mark">H</div><div><div class="brand-t">人类大历史 · 六书精读合集</div><div class="brand-s">三位学者 · 六部著作 · 一条主线</div></div></div>
+    <div class="brand"><div class="brand-mark">H</div><div><div class="brand-t">人类大历史 · 七书精读合集</div><div class="brand-s">四位学者 · 七部著作 · 一条主线</div></div></div>
     <nav class="topnav">
-      <a href="#books">六本书</a>
+      <a href="#books">七本书</a>
       <a href="#author-diamond">戴蒙德</a>
       <a href="#author-harari">赫拉利</a>
       <a href="#author-paabo">帕博</a>
+      <a href="#author-dawkins">道金斯</a>
       <a href="#compare">对照表</a>
       <a href="#relation">思想脉络</a>
       <a href="#timeline">发展时间线</a>
@@ -283,13 +302,13 @@ td b{color:var(--ink)}
 
   <header class="hero">
     <div class="hero-in">
-      <div class="eyebrow"><i></i>从古 DNA 到文明 · 从大陆轴线到虚构故事、数据主义与当下抉择</div>
-      <h1>我们是谁，世界为何如此，又将走向何处<span class="thin">DIAMOND × HARARI × PÄÄBO · 人类大历史精读</span></h1>
-      <p>演化生物学家<b>贾雷德·戴蒙德</b>、历史学家<b>尤瓦尔·赫拉利</b>与古遗传学家<b>斯万特·帕博</b>，用六部横跨古基因组学、生物学、地理学、历史学与未来学的著作，接力回答人类最根本的追问：<b>我们究竟是什么？基因里留着谁的痕迹？为什么世界成了今天这个样子？进步又把我们带向何方？</b>本页将六本书汇于一处，分页深读、一页对照。</p>
+      <div class="eyebrow"><i></i>从基因视角到古 DNA · 从大陆轴线到虚构故事、数据主义与当下抉择</div>
+      <h1>我们是谁，世界为何如此，又将走向何处<span class="thin">DAWKINS × DIAMOND × HARARI × PÄÄBO · 人类大历史精读</span></h1>
+      <p>演化生物学家<b>理查德·道金斯</b>与<b>贾雷德·戴蒙德</b>、历史学家<b>尤瓦尔·赫拉利</b>、古遗传学家<b>斯万特·帕博</b>，用七部横跨基因演化论、古基因组学、生物学、地理学、历史学与未来学的著作，接力回答人类最根本的追问：<b>基因如何塑造我们？我们究竟是什么？基因里留着谁的痕迹？为什么世界成了今天这个样子？进步又把我们带向何方？</b>本页将七本书汇于一处，分页深读、一页对照。</p>
       <div class="hero-meta">
-        <span>收录 <b>6 部代表作 · 共 113 章</b></span>
-        <span>三位作者 <b>戴蒙德 2 · 赫拉利 3 · 帕博 1</b></span>
-        <span>时间跨度 <b>1991 → 2018（帕博回忆录 2014）</b></span>
+        <span>收录 <b>7 部代表作 · 共 128 章</b></span>
+        <span>四位作者 <b>道金斯 1 · 戴蒙德 2 · 赫拉利 3 · 帕博 1</b></span>
+        <span>时间跨度 <b>1976 → 2018（帕博回忆录 2014）</b></span>
         <span>荣誉 <b>普利策奖 · 英国科普图书奖 · 文津图书奖 · 2022 诺贝尔奖</b></span>
       </div>
     </div>
@@ -297,8 +316,8 @@ td b{color:var(--ink)}
 
   <!-- BOOKS -->
   <section class="sec" id="books">
-    <div class="sec-h"><span class="k">01</span><h2>六部著作 · 分册精读</h2></div>
-    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。前两部出自戴蒙德，中间三部为赫拉利「简史三部曲」，第六部为帕博的古基因组学回忆录。</p>
+    <div class="sec-h"><span class="k">01</span><h2>七部著作 · 分册精读</h2></div>
+    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。第七部为道金斯的「基因视角」奠基之作，前两部出自戴蒙德，中间三部为赫拉利「简史三部曲」，第六部为帕博的古基因组学回忆录。</p>
     <div class="books">
 
       <a class="book b1" href="third-chimpanzee.html">
@@ -424,6 +443,33 @@ td b{color:var(--ink)}
             <li><b>订正</b>：推翻《第三种黑猩猩》「未混血」旧说</li>
           </ul>
           <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+        </div>
+      </a>
+
+      <a class="book b7" href="selfish-gene.html">
+        <div class="book-band"></div>
+        <div class="book-in">
+          <div class="book-top">
+            <div class="book-cover"><img src="cover-selfish.jpg" alt="《自私的基因》封面"></div>
+            <div><span class="book-tag">道金斯 · 1976</span><h3>自私的基因</h3><div class="sub">The Selfish Gene · 基因视角的演化论</div></div>
+          </div>
+          <div class="book-main">
+            <div>
+              <p class="one">全书把自然选择的单位落到<b>基因</b>：个体只是基因复制自己的「生存机器」，<b>「自私」是不含意识与道德的技术比喻</b>。从亲缘选择（rB&gt;C）、ESS、两性战争，到互惠利他与「觅母」（meme），最后留给人一句<b>「只有我们能反抗自私复制因子的暴政」</b>。</p>
+              <div class="book-stats">
+                <div class="bs"><div class="v">15 章</div><div class="l">40 周年增订版</div></div>
+                <div class="bs"><div class="v">rB&gt;C</div><div class="l">汉密尔顿法则</div></div>
+                <div class="bs"><div class="v">1976</div><div class="l">首版</div></div>
+              </div>
+            </div>
+            <div>
+              <ul class="book-points">
+                <li><b>底层机制</b>：复制因子 vs 载体、亲缘选择、进化稳定策略、延伸的表型</li>
+                <li><b>深读</b>：为何「自私」能推出合作 · 澄清基因决定论 · 觅母与虚构故事</li>
+              </ul>
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+            </div>
+          </div>
         </div>
       </a>
 
@@ -649,45 +695,124 @@ td b{color:var(--ink)}
       <span class="bk">Green et al., 尼安德特人基因组草图<span class="y">Science 2010</span></span>
       <span class="bk">Reich et al., 丹尼索瓦人基因组<span class="y">Nature 2010</span></span>
     </div>
-    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作；其余为奠定古基因组学的标志性论文。帕博与戴蒙德、赫拉利为三位不同作者，本合集前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博。</p>
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作；其余为奠定古基因组学的标志性论文。帕博与道金斯、戴蒙德、赫拉利为四位不同作者，本合集前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博、第七部出自道金斯。</p>
+  </section>
+
+  <!-- AUTHOR 4: DAWKINS -->
+  <section class="sec" id="author-dawkins">
+    <div class="sec-h"><span class="k">05</span><h2>关于作者 · 理查德·道金斯</h2></div>
+    <p class="sec-sub">第七本书的作者。一位把「基因」确立为演化分析单位的演化生物学家与科学传播者——1976 年一本书改写了几代人对生命与自身的理解，也为本合集补上最底层的「基因视角」。</p>
+
+    <div class="author-hero">
+      <div class="paabo-visual">
+        <div class="paabo-portrait">
+          <img src="richard-dawkins.jpg" alt="理查德·道金斯（Richard Dawkins）肖像，David Shankbone 摄于 2010 年库珀联盟" loading="lazy">
+          <div class="cap">理查德·道金斯 · Richard Dawkins</div>
+        </div>
+        <div class="harari-cover-row">
+          <div class="mini"><img src="cover-selfish.jpg" alt="《自私的基因》封面"></div>
+          <div class="t"><b>《自私的基因》</b>英文原版 1976 · 中信出版集团 40 周年增订版（卢允中 等译）<br>本合集以「基因视角」为底层，串起物种身世、大陆命运与虚构故事</div>
+        </div>
+      </div>
+      <div class="author-tax">
+        <h3>理查德·道金斯 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">Richard Dawkins</span></h3>
+        <div class="role" style="color:var(--plum)">演化生物学家 · 动物行为学家 · 科学传播者 · 作家</div>
+        <p>1941 年 3 月 26 日生于<b>英属肯尼亚内罗毕</b>，1949 年随家人迁回英国。1954—1959 年就读奥多中学（Oundle School），1962 年获<b>牛津大学贝利奥尔学院</b>动物学学士，师从动物行为学家、1973 年诺贝尔生理学或医学奖得主<b>尼古拉斯·廷贝亨（Nikolaas Tinbergen）</b>，1966—1967 年获牛津大学博士学位。</p>
+        <p>1967—1969 年任<b>加州大学伯克利分校</b>动物学助理教授，1970 年返回牛津任讲师并成为<b>新学院（New College）</b>研究员，1990 年任牛津动物学正教授。1995—2008 年出任牛津首位<b>查尔斯·西蒙尼「公众理解科学」教授</b>（由微软创始人之一查尔斯·西蒙尼捐资设立）。</p>
+        <p>1976 年出版处女作<b>《自私的基因》</b>，以「基因中心演化观」与自造词「觅母（meme）」轰动学界与公众；2001 年当选<b>英国皇家学会会士（FRS）</b>，1997 年当选英国皇家文学会会士（FRSL）。他也是当代最著名的无神论公共辩论者之一，与丹尼特、哈里斯、希钦斯并称「新无神论四骑士」。</p>
+        <div class="author-facts">
+          <div class="af"><div class="k">出生</div><div class="v">1941.03.26 · 肯尼亚内罗毕</div></div>
+          <div class="af"><div class="k">学历</div><div class="v">牛津大学 动物学 · 博士</div></div>
+          <div class="af"><div class="k">导师</div><div class="v">尼古拉斯·廷贝亨（诺奖）</div></div>
+          <div class="af"><div class="k">教席</div><div class="v">牛津首位西蒙尼科普教授</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="quote-band" style="border-left-color:var(--plum);background:var(--plum-soft)">
+      「成功的基因的一个突出特性，就是其无情的自私性……在这个世界上，只有我们，我们人类，能够反抗自私的复制因子的暴政。」
+      <em>—— 道金斯《自私的基因》第 2 章、第 11 章核心命题（本合集概述）</em>
+    </div>
+
+    <div class="sub-h">三条思想主线</div>
+    <div class="careers">
+      <div class="career" style="border-top-color:var(--plum)"><div class="cn">LINE 01 · 1976—</div><h4>基因中心演化观</h4><p>《自私的基因》确立<b>复制因子 vs 载体</b>：自然选择以基因为计分单位，用亲缘选择、ESS、互惠利他重算利他与合作。</p></div>
+      <div class="career c2" style="border-top-color:var(--violet)"><div class="cn">LINE 02 · 1982—</div><h4>延伸的表型与复杂性的累积</h4><p>《延伸的表型》（1982）把基因影响扩至体外与他者；《盲眼钟表匠》（1986）解释累积自然选择如何造出复杂生命。</p></div>
+      <div class="career c3" style="border-top-color:var(--red)"><div class="cn">LINE 03 · 2006—</div><h4>科学传播与公共辩论</h4><p>《上帝的错觉》（2006）等作与「新无神论」辩论让其成为全球公共知识分子；2006 年创立<b>道金斯理性与科学基金会</b>。</p></div>
+    </div>
+
+    <div class="author-grid">
+      <div class="abox"><h4>为什么是他？把「视角」变成一把通用尺子</h4>
+        <ul>
+          <li><b>还原到最小单位</b>：把达尔文自然选择的计分对象从个体／物种下移到<b>基因</b>，一举统一亲代照料、利他、两性冲突与合作，被称作「基因之眼」。</li>
+          <li><b>造词与跨界</b>：首创 <b>meme（觅母）</b>，把复制因子逻辑推进到文化演化，影响了此后数十年的社会学、心理学与互联网语境。</li>
+          <li><b>澄清而非煽动</b>：面对「基因决定论」的长期误读，他在 40 周年增订版专增两章辩驳，坚持区分「描述演化」与「提倡规范」。</li>
+        </ul>
+      </div>
+      <div class="abox"><h4>主要荣誉与影响</h4>
+        <div class="honors">
+          <span class="honor"><b>英国皇家学会会士</b> FRS 2001</span>
+          <span class="honor"><b>英国皇家文学会会士</b> FRSL 1997</span>
+          <span class="honor"><b>法拉第科学传播奖</b> 1990</span>
+          <span class="honor"><b>莎士比亚奖</b> 2005</span>
+          <span class="honor"><b>刘易斯·托马斯科学写作奖</b> 2006</span>
+          <span class="honor"><b>《时代》</b> 全球百大影响人物 2007</span>
+        </div>
+        <p style="margin-top:12px">2017 年英国皇家学会科学图书奖 30 周年民意调查中，《自私的基因》被列为<b>史上最有影响力的科学书籍</b>，位列达尔文《物种起源》与牛顿《数学原理》之前；2004 年牛津贝利奥尔学院设立「道金斯奖」。他自称「达尔文的罗威纳犬」。</p>
+      </div>
+    </div>
+
+    <div class="sub-h">著作谱系</div>
+    <div class="books-line">
+      <span class="bk hi7">《自私的基因》<span class="y">1976</span></span>
+      <span class="bk">《延伸的表型》<span class="y">1982</span></span>
+      <span class="bk">《盲眼钟表匠》<span class="y">1986</span></span>
+      <span class="bk">《解析彩虹》<span class="y">1998</span></span>
+      <span class="bk">《祖先的故事》<span class="y">2004</span></span>
+      <span class="bk">《上帝的错觉》<span class="y">2006</span></span>
+      <span class="bk">《地球上最伟大的表演》<span class="y">2009</span></span>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作。道金斯与戴蒙德、赫拉利、帕博为四位不同作者，本合集第七部出自道金斯、前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博。</p>
   </section>
 
   <!-- COMPARE -->
   <section class="sec" id="compare">
-    <div class="sec-h"><span class="k">05</span><h2>一页对照</h2></div>
-    <p class="sec-sub">六本书共享「反种族优越论、反目的论、跨学科实证」的底色，却分头处理从「基因里的古人类痕迹」到「当下抉择」不同层次的问题。</p>
+    <div class="sec-h"><span class="k">06</span><h2>一页对照</h2></div>
+    <p class="sec-sub">七本书共享「反种族优越论、反目的论、跨学科实证」的底色，却分头处理从「基因里的复制逻辑」到「当下抉择」不同层次的问题。</p>
     <div class="tbl-wrap"><table>
-      <tr><th>维度</th><th class="c1">《第三种黑猩猩》</th><th class="c2">《枪炮、病菌与钢铁》</th><th class="c3">《人类简史》</th><th class="c4">《未来简史》</th><th class="c5">《今日简史》</th><th class="c6">《尼安德特人》</th></tr>
-      <tr><td>作者 / 首版</td><td>戴蒙德 · 1991</td><td>戴蒙德 · 1997</td><td>赫拉利 · 2011(希)/2014(中)</td><td>赫拉利 · 2015(希)/2016(英)</td><td>赫拉利 · 2018</td><td>帕博 · 2014(英)/2018(中)</td></tr>
-      <tr><td>分析尺度</td><td><b>物种尺度</b>：人从何而来</td><td><b>大陆尺度</b>：各洲为何悬殊</td><td><b>物种＋意义</b>：人为何统治</td><td><b>物种＋技术</b>：往后往何处去</td><td><b>当下全球</b>：此刻如何自处</td><td><b>基因组尺度</b>：骨头里藏着谁</td></tr>
-      <tr><td>核心问题</td><td>基因仅差 1.6%，为何与黑猩猩截然不同？</td><td>为何是欧亚征服新大陆，而非相反？</td><td>智人凭什么支配地球？进步让我们更幸福吗？</td><td>旧敌退场后，人文主义会被自己的科技推翻吗？</td><td>旧故事崩塌的今天，我们该关注什么、教孩子什么？</td><td>4 万年前的 DNA 能否读出？我们与尼安德特人究竟什么关系？</td></tr>
-      <tr><td>主要答案</td><td>调控改写＋文化爆发；光明与阴暗同源</td><td>环境禀赋（物种＋轴线）经正反馈放大</td><td><b>虚构故事</b>支撑大规模合作；三次革命＋进步悖论</td><td>生物即算法、智能与意识<b>大分离</b>、<b>数据主义</b>或取代人文主义</td><td>三大挑战跨国界；<b>清晰见解</b>、谦逊与教育 4C 是个人锚点</td><td>古 DNA 实证<b>基因流动</b>：非非洲现代人含 1%–4% 尼安德特人基因，另发现丹尼索瓦人</td></tr>
-      <tr><td>关键概念</td><td>第三种黑猩猩、隐蔽排卵、祖母效应、自毁临界</td><td>耶利之问、终极因/近因、大陆轴线、最优分裂</td><td>虚构故事、认知革命、农业骗局、承认无知</td><td>生物即算法、无用阶级、大分离、数据主义</td><td>黑入人类、后真相、全球合作、教育 4C、冥想</td><td>古基因组学、污染控制、线粒体 vs 核 DNA、基因流动、适应性渗入</td></tr>
-      <tr><td>结构</td><td>五部 · 19 章</td><td>四部 · 19 章</td><td>四部 · 20 章（＋后记）</td><td>三部 · 11 章（含第 1 章引子）</td><td>五部 · 21 章（＋引言）</td><td>23 章（＋前言后记，科研回忆录）</td></tr>
-      <tr><td>共同立场</td><td colspan="6"><b>反种族/基因优越论、反目的论</b>：用演化生物学＋人类学＋地理＋考古＋古基因组＋科技的跨学科实证，把「理所当然」的格局还原成可追溯的因果链。赫拉利明确自陈受戴蒙德《枪炮、病菌与钢铁》启发；帕博的基因组实证则直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说。</td></tr>
+      <tr><th>维度</th><th class="c7">《自私的基因》</th><th class="c1">《第三种黑猩猩》</th><th class="c2">《枪炮、病菌与钢铁》</th><th class="c3">《人类简史》</th><th class="c4">《未来简史》</th><th class="c5">《今日简史》</th><th class="c6">《尼安德特人》</th></tr>
+      <tr><td>作者 / 首版</td><td>道金斯 · 1976</td><td>戴蒙德 · 1991</td><td>戴蒙德 · 1997</td><td>赫拉利 · 2011(希)/2014(中)</td><td>赫拉利 · 2015(希)/2016(英)</td><td>赫拉利 · 2018</td><td>帕博 · 2014(英)/2018(中)</td></tr>
+      <tr><td>分析尺度</td><td><b>基因尺度</b>：复制逻辑如何塑造行为</td><td><b>物种尺度</b>：人从何而来</td><td><b>大陆尺度</b>：各洲为何悬殊</td><td><b>物种＋意义</b>：人为何统治</td><td><b>物种＋技术</b>：往后往何处去</td><td><b>当下全球</b>：此刻如何自处</td><td><b>基因组尺度</b>：骨头里藏着谁</td></tr>
+      <tr><td>核心问题</td><td>若基因为「自私」的复制因子，利他、合作与文化如何可能？</td><td>基因仅差 1.6%，为何与黑猩猩截然不同？</td><td>为何是欧亚征服新大陆，而非相反？</td><td>智人凭什么支配地球？进步让我们更幸福吗？</td><td>旧敌退场后，人文主义会被自己的科技推翻吗？</td><td>旧故事崩塌的今天，我们该关注什么、教孩子什么？</td><td>4 万年前的 DNA 能否读出？我们与尼安德特人究竟什么关系？</td></tr>
+      <tr><td>主要答案</td><td>自然选择以<b>基因为单位</b>；亲缘选择、ESS、互惠利他可推导合作；<b>觅母</b>推广到文化；人可反抗复制因子</td><td>调控改写＋文化爆发；光明与阴暗同源</td><td>环境禀赋（物种＋轴线）经正反馈放大</td><td><b>虚构故事</b>支撑大规模合作；三次革命＋进步悖论</td><td>生物即算法、智能与意识<b>大分离</b>、<b>数据主义</b>或取代人文主义</td><td>三大挑战跨国界；<b>清晰见解</b>、谦逊与教育 4C 是个人锚点</td><td>古 DNA 实证<b>基因流动</b>：非非洲现代人含 1%–4% 尼安德特人基因，另发现丹尼索瓦人</td></tr>
+      <tr><td>关键概念</td><td>复制因子/载体、生存机器、亲缘选择 rB&gt;C、ESS、互惠利他、觅母、延伸的表型</td><td>第三种黑猩猩、隐蔽排卵、祖母效应、自毁临界</td><td>耶利之问、终极因/近因、大陆轴线、最优分裂</td><td>虚构故事、认知革命、农业骗局、承认无知</td><td>生物即算法、无用阶级、大分离、数据主义</td><td>黑入人类、后真相、全球合作、教育 4C、冥想</td><td>古基因组学、污染控制、线粒体 vs 核 DNA、基因流动、适应性渗入</td></tr>
+      <tr><td>结构</td><td>15 章（40 周年增订版；首版 11 章）</td><td>五部 · 19 章</td><td>四部 · 19 章</td><td>四部 · 20 章（＋后记）</td><td>三部 · 11 章（含第 1 章引子）</td><td>五部 · 21 章（＋引言）</td><td>23 章（＋前言后记，科研回忆录）</td></tr>
+      <tr><td>共同立场</td><td colspan="7"><b>反种族/基因优越论、反目的论</b>：用演化生物学＋人类学＋地理＋考古＋古基因组＋科技的跨学科实证，把「理所当然」的格局还原成可追溯的因果链。道金斯以基因为计分单位，同时明确反对把「自私」当成宿命论或道德主张；赫拉利自陈受戴蒙德《枪炮、病菌与钢铁》启发；帕博的基因组实证则直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说。</td></tr>
     </table></div>
   </section>
 
   <!-- RELATION -->
   <section class="sec" id="relation">
-    <div class="sec-h"><span class="k">06</span><h2>六书的思想脉络</h2></div>
-    <p class="sec-sub">帕博从骨头里读出基因，戴蒙德走完「从身体到文明」的两步，赫拉利接棒把问题依次推向「虚构与意义」「技术与终点」「此刻的抉择」——六本连看，是从古 DNA 一路铺到当代焦虑的完整光谱。</p>
+    <div class="sec-h"><span class="k">07</span><h2>七书的思想脉络</h2></div>
+    <p class="sec-sub">道金斯先立起「基因视角」的底层算法，帕博从骨头里读出基因，戴蒙德走完「从身体到文明」的两步，赫拉利接棒把问题依次推向「虚构与意义」「技术与终点」「此刻的抉择」——七本连看，是从复制因子一路铺到当代焦虑的完整光谱。</p>
     <div class="rel">
-      <div class="rel-card f"><div class="rn">STEP 00 · 帕博 2010/14</div><h4>尼安德特人</h4><p class="q">「基因里，还留着谁？」</p><p>用古基因组一手实证：我们是非洲智人，也带着尼安德特人与丹尼索瓦人的片段，为「物种身世」打底。</p></div>
-      <div class="rel-card a"><div class="rn">STEP 01 · 戴蒙德 1991</div><h4>第三种黑猩猩</h4><p class="q">「我们到底是个什么物种？」</p><p>从分子到行为，确立人与动物的连续性与特殊性：文化、语言、艺术、仇外与环境破坏同源而生。</p></div>
-      <div class="rel-card b"><div class="rn">STEP 02 · 戴蒙德 1997</div><h4>枪炮、病菌与钢铁</h4><p class="q">「为何这份爆发先在欧亚落地？」</p><p>把「文化爆发」投到地图上，用地理与物种禀赋解释一万三千年的权力与财富分配。</p></div>
-      <div class="rel-card c"><div class="rn">STEP 03 · 赫拉利 2011/14</div><h4>人类简史</h4><p class="q">「凭什么统治，又走向何方？」</p><p>再往上追一层到「虚构故事」，并把个体幸福、进步代价与「智人末日」拉进视野。</p></div>
-      <div class="rel-card d"><div class="rn">STEP 04 · 赫拉利 2015/16</div><h4>未来简史</h4><p class="q">「赢了之后，人还是主角吗？」</p><p>把人文主义的地基（自由意志、自我）交给生物科技与 AI 去拆，推演出无用阶级与数据主义。</p></div>
-      <div class="rel-card e"><div class="rn">STEP 05 · 赫拉利 2018</div><h4>今日简史</h4><p class="q">「那此刻，我们该怎么办？」</p><p>从远眺回到当下：三大跨国挑战、后真相与算法霸权，落回谦逊、教育与观察自我的心智。</p></div>
+      <div class="rel-card g"><div class="rn">STEP 00 · 道金斯 1976</div><h4>自私的基因</h4><p class="q">「基因如何塑造一切？」</p><p>确立「基因＝复制因子、个体＝生存机器」的底层算法，用亲缘选择与互惠推导合作，并造出「觅母」通向文化。</p></div>
+      <div class="rel-card f"><div class="rn">STEP 01 · 帕博 2010/14</div><h4>尼安德特人</h4><p class="q">「基因里，还留着谁？」</p><p>用古基因组一手实证：我们是非洲智人，也带着尼安德特人与丹尼索瓦人的片段，为「物种身世」打底。</p></div>
+      <div class="rel-card a"><div class="rn">STEP 02 · 戴蒙德 1991</div><h4>第三种黑猩猩</h4><p class="q">「我们到底是个什么物种？」</p><p>从分子到行为，确立人与动物的连续性与特殊性：文化、语言、艺术、仇外与环境破坏同源而生。</p></div>
+      <div class="rel-card b"><div class="rn">STEP 03 · 戴蒙德 1997</div><h4>枪炮、病菌与钢铁</h4><p class="q">「为何这份爆发先在欧亚落地？」</p><p>把「文化爆发」投到地图上，用地理与物种禀赋解释一万三千年的权力与财富分配。</p></div>
+      <div class="rel-card c"><div class="rn">STEP 04 · 赫拉利 2011/14</div><h4>人类简史</h4><p class="q">「凭什么统治，又走向何方？」</p><p>再往上追一层到「虚构故事」，并把个体幸福、进步代价与「智人末日」拉进视野。</p></div>
+      <div class="rel-card d"><div class="rn">STEP 05 · 赫拉利 2015/16</div><h4>未来简史</h4><p class="q">「赢了之后，人还是主角吗？」</p><p>把人文主义的地基（自由意志、自我）交给生物科技与 AI 去拆，推演出无用阶级与数据主义。</p></div>
+      <div class="rel-card e"><div class="rn">STEP 06 · 赫拉利 2018</div><h4>今日简史</h4><p class="q">「那此刻，我们该怎么办？」</p><p>从远眺回到当下：三大跨国挑战、后真相与算法霸权，落回谦逊、教育与观察自我的心智。</p></div>
     </div>
-    <p style="font-size:12.8px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>。戴蒙德的《崩溃》（2005）补上「社会选择」，赫拉利的《未来简史》《今日简史》接着追问「智人之后」与「此时此地」——这套合集的共同底色是：<b>不靠目的论与优越论，而靠可检验的证据还原因果；看清，才谈得上选择。</b></p>
+    <p style="font-size:12.8px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>道金斯把「自私」当作不含道德的技术描述，并留给人「反抗自私复制因子」的出口；赫拉利的「虚构故事」与道金斯的「觅母」隔三十余年遥相呼应，都指向文化如何复制与聚合。帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>——这套合集的共同底色是：<b>不靠目的论与优越论，而靠可检验的证据还原因果；看清，才谈得上选择。</b></p>
   </section>
 
   <!-- TIMELINE -->
   <section class="sec" id="timeline">
-    <div class="sec-h"><span class="k">07</span><h2>人类发展时间线 · 从人猿分道到当下</h2></div>
-    <p class="sec-sub">从人支与黑猩猩支的共同祖先分离、各赴不同环境那一刻起，把六本书里的人类发展串成一条连续时间轴。<b>所有年代与事件均出自这六本书，不增书外内容</b>，每个节点标注出处；同一事件在不同书中有不同视角或后续订正的，一并标出。</p>
+    <div class="sec-h"><span class="k">08</span><h2>人类发展时间线 · 从人猿分道到当下</h2></div>
+    <p class="sec-sub">从人支与黑猩猩支的共同祖先分离、各赴不同环境那一刻起，把七本书里的人类发展串成一条连续时间轴。<b>所有年代与事件均出自这七本书，不增书外内容</b>，每个节点标注出处；同一事件在不同书中有不同视角或后续订正的，一并标出。</p>
     <div class="tl-key">
+      <span><i style="background:var(--plum)"></i>《自私的基因》</span>
       <span><i style="background:var(--ochre)"></i>《第三种黑猩猩》</span>
       <span><i style="background:var(--umber)"></i>《尼安德特人》</span>
       <span><i style="background:var(--red)"></i>《人类简史》</span>
@@ -698,6 +823,7 @@ td b{color:var(--ink)}
     <div class="tl">
 
       <div class="tl-era">一 · 人猿分道：各自走进不同环境 <span>物种起点</span></div>
+      <div class="tl-item c7"><div class="tl-when">机制层 · 贯穿全程<small>非具体年代</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>基因视角：从复制因子到亲缘选择</h4><p>贯穿这条时间线的底层算法由《自私的基因》给出：自然选择以<b>基因为复制因子</b>计分，个体是生存机器；<b>亲缘选择（rB&gt;C）</b>、ESS 与互惠利他解释利他与合作如何从「自私」中推出，<b>觅母</b>则把复制逻辑延伸到文化。此节点为机制视角，不新增年代。</p><span class="tl-src">《自私的基因》第 2、6、10–12 章</span></div></div>
       <div class="tl-item c1"><div class="tl-when">约 600–800 万年前<small>共同祖先分离</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>人猿分道扬镳</h4><p>人类与黑猩猩、倭黑猩猩的<b>共同祖先分离</b>——并非「当时已是人族」，而是分化之后才产生人支与黑猩猩支，两支自此各赴不同环境、各自演化；基因只差约 <b>1.6%</b>，结局却截然不同。</p><span class="tl-src">《第三种黑猩猩》第 1–2 章</span></div></div>
       <div class="tl-item c1"><div class="tl-when">约 400 万年前<small>南方古猿</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>直立行走</h4><p>南方古猿双足直立，解放双手，为工具与脑容量扩张铺路。</p><span class="tl-src">《第三种黑猩猩》时间锚点</span></div></div>
       <div class="tl-item c1"><div class="tl-when">约 250 万年前起<small>「大跃进」</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>石器、用火与协作狩猎</h4><p>工具制造、用火与协作狩猎推动文化爆发，也是同类暴力被技术放大的起点——光明与阴暗同源。</p><span class="tl-src">《第三种黑猩猩》第 2 章</span></div></div>
@@ -723,34 +849,36 @@ td b{color:var(--ink)}
       <div class="tl-item c4"><div class="tl-when">书中推演 · 非预言<small>开放结局</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>大分离与数据主义？——故事还没写完</h4><p>若信息效率成为最高价值，可能出现「无用阶级」与「神人」分化、价值从人转向「信数据得永生」的数据主义。<b>赫拉利自陈这不是预言</b>：同样的科技可长出截然不同的社会，选择权仍在人手里。</p><span class="tl-src">《未来简史》第 9–12 章</span><span class="tl-src">《今日简史》第 18–21 章</span></div></div>
 
     </div>
-    <div class="tl-note"><b>关于这条时间线的三条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；③ <b>已发生与推演分开</b>——末节点为赫拉利的趋势判断而非确定日程。全部年代与论断均可点击对应书卡进入精读页核验。</div>
+    <div class="tl-note"><b>关于这条时间线的四条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>机制与年代分开</b>——《自私的基因》给出的是贯穿全程的基因机制视角，不新增具体年代，故单列为「机制层」节点；③ <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；④ <b>已发生与推演分开</b>——末节点为赫拉利的趋势判断而非确定日程。全部年代与论断均可点击对应书卡进入精读页核验。</div>
   </section>
 
   <!-- ORDER -->
   <section class="sec" id="order" style="border-bottom:none">
-    <div class="sec-h"><span class="k">08</span><h2>怎么读</h2></div>
+    <div class="sec-h"><span class="k">09</span><h2>怎么读</h2></div>
     <div class="order">
       <div class="ocard"><h3>先读哪一本？</h3><ol>
+        <li><b>想先立起「基因视角」的底层逻辑</b> → 《自私的基因》，第 2 章「复制因子」与第 6 章「基因种族」是全书中枢。</li>
         <li><b>想知道「基因里留着谁的痕迹」</b> → 《尼安德特人》，第 16–18 章「基因流动」是全书高潮。</li>
         <li><b>想先弄懂「人是什么」</b> → 《第三种黑猩猩》，尤其第一部与深读「1% 差异为何造就鸿沟」。</li>
         <li><b>想先弄懂「世界为何不平等」</b> → 《枪炮、病菌与钢铁》，第 3 章卡哈马卡 + 第 10 章大陆轴线是最快入口。</li>
         <li><b>想要最宏观、最好读的全球框架</b> → 直接进《人类简史》，第 2 章「知善恶树」是全书中枢。</li>
         <li><b>关心 AI 与人类未来</b> → 《未来简史》第 8—11 章；<b>想对准当下焦虑</b> → 《今日简史》，逐题拆解。</li>
-        <li><b>六本顺读</b> → 基因组身世 → 物种身世 → 大陆命运 → 虚构与意义 → 技术终点 → 当下抉择。</li>
+        <li><b>七本顺读</b> → 基因视角 → 基因组身世 → 物种身世 → 大陆命运 → 虚构与意义 → 技术终点 → 当下抉择。</li>
       </ol></div>
       <div class="ocard"><h3>阅读提醒</h3><ul style="list-style:none">
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--plum)"></span>《自私的基因》的「自私」是不含意识与道德的技术比喻，并非为自私辩护；40 周年增订版新增第 14–15 章，正是为澄清「基因决定论」与「泛适应论」两大误读。</li>
         <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--ochre)"></span>戴蒙德两书成于 1990 年代，部分数据已有更新，站内均标注口径与后续修正；「最优分裂」争议较大，宜配合批评一节阅读。</li>
         <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--teal)"></span>《第三种黑猩猩》的「1.6%」与「大跃进」是谜题，分子机制是此后二十年基因组学补上的，站内已划分书内／书外出处。</li>
-        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--red)"></span>《人类简史》的「认知革命」「农业骗局」洞见锋利，但学界对其时间点与「虚构」概念争议不小，宜作启发性框架。</li>
-        <li style="position:relative;padding-left:15px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--indigo)"></span>《未来简史》的「无用阶级 / 1% 与 99%」是警醒性极端推演而非预言；《今日简史》成于 2018 年，具体政治案例属时代切片，宜看其框架而非当成今日定论。</li>
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--red)"></span>《人类简史》的「认知革命」「农业骗局」洞见锋利，但学界对其时间点与「虚构」概念争议不小，宜作启发性框架；其「虚构故事」可与道金斯「觅母」对照阅读。</li>
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--indigo)"></span>《未来简史》的「无用阶级 / 1% 与 99%」是警醒性极端推演而非预言；《今日简史》成于 2018 年，具体政治案例属时代切片，宜看其框架而非当成今日定论。</li>
         <li style="position:relative;padding-left:15px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--umber)"></span>《尼安德特人》是一手科研回忆录，证据链扎实；但「1%–4%」「~6%」是 2010 年后的更新值（书中初估约 2%），本页已把书内原话与后续更新分别标注。</li>
       </ul></div>
     </div>
   </section>
 
   <footer class="foot">
-    <div>本合集为贾雷德·戴蒙德、尤瓦尔·赫拉利与斯万特·帕博六部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，赫拉利肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书（后浪／浙江教育出版社版）获取，帕博肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）。版权归原权利人所有，仅用于学习导览。</div>
-    <div><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a></div>
+    <div>本合集为理查德·道金斯、贾雷德·戴蒙德、尤瓦尔·赫拉利与斯万特·帕博七部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片（经 Wikimedia Commons 收录版本获取）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，赫拉利肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书（后浪／浙江教育出版社版）获取，帕博肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）。版权归原权利人所有，仅用于学习导览。</div>
+    <div><a href="selfish-gene.html">自私的基因 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a></div>
   </footer>
 
 </div>
