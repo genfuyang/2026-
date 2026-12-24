@@ -135,6 +135,33 @@ td b{color:var(--ink)}
 .rel-card.e{border-top:3px solid var(--moss)}
 .rel-card.f{border-top:3px solid var(--umber)}
 
+/* Timeline */
+.tl{position:relative;margin-top:6px}
+.tl:before{content:"";position:absolute;left:152px;top:10px;bottom:10px;width:2px;background:var(--line2)}
+.tl-era{position:relative;z-index:2;background:var(--bg);width:100%;display:flex;align-items:center;gap:10px;margin:26px 0 14px;font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--ink)}
+.tl-era:first-child{margin-top:4px}
+.tl-era span{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.4px;color:var(--muted);padding:3px 10px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+.tl-item{display:grid;grid-template-columns:136px 32px 1fr;align-items:start;margin-bottom:14px}
+.tl-when{text-align:right;padding:12px 14px 0 0;font-family:var(--serif);font-size:13px;font-weight:800;color:var(--ink);line-height:1.35}
+.tl-when small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:400;color:var(--muted);margin-top:2px}
+.tl-dot{position:relative;display:flex;justify-content:center;padding-top:17px;z-index:1}
+.tl-dot i{width:12px;height:12px;border-radius:50%;background:currentColor;border:2px solid var(--paper);box-shadow:0 0 0 1.5px currentColor}
+.tl-card{background:var(--paper);border:1px solid var(--line);border-left:3px solid currentColor;border-radius:11px;padding:13px 16px;margin-left:8px}
+.tl-card h4{font-size:14.5px;font-weight:700;margin-bottom:4px;color:var(--ink)}
+.tl-card p{font-size:12.5px;color:var(--sub);line-height:1.7}
+.tl-card p b{color:var(--ink)}
+.tl-src{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;margin:8px 6px 0 0}
+.tl-item.c1{color:var(--ochre)}.tl-item.c1 .tl-src{background:var(--ochre-soft);color:var(--ochre)}
+.tl-item.c2{color:var(--teal)}.tl-item.c2 .tl-src{background:var(--teal-soft);color:var(--teal)}
+.tl-item.c3{color:var(--red)}.tl-item.c3 .tl-src{background:var(--red-soft);color:var(--red)}
+.tl-item.c4{color:var(--indigo)}.tl-item.c4 .tl-src{background:var(--indigo-soft);color:var(--indigo)}
+.tl-item.c5{color:var(--moss)}.tl-item.c5 .tl-src{background:var(--moss-soft);color:var(--moss)}
+.tl-item.c6{color:var(--umber)}.tl-item.c6 .tl-src{background:var(--umber-soft);color:var(--umber)}
+.tl-note{margin-top:18px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12.4px;color:var(--sub);line-height:1.8}
+.tl-note b{color:var(--ink)}
+.tl-key{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:11.5px;color:var(--muted)}
+.tl-key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+
 /* Reading order */
 .order{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
 .ocard{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
@@ -227,6 +254,13 @@ td b{color:var(--ink)}
   .order,.author-grid,.careers{grid-template-columns:1fr}
   .hero h1{font-size:32px}
   .sec h2{font-size:23px}
+  .tl:before{left:8px}
+  .tl-item{grid-template-columns:20px 1fr;gap:0 10px;margin-bottom:16px}
+  .tl-era{font-size:14px;flex-wrap:wrap}
+  .tl-when{grid-column:2;grid-row:1;text-align:left;padding:0;font-size:12.5px}
+  .tl-when small{display:inline;margin-left:8px;margin-top:0}
+  .tl-dot{grid-column:1;grid-row:1 / span 2;padding-top:4px}
+  .tl-card{grid-column:2;margin-left:0}
 }
 </style>
 </head>
@@ -242,6 +276,7 @@ td b{color:var(--ink)}
       <a href="#author-paabo">帕博</a>
       <a href="#compare">对照表</a>
       <a href="#relation">思想脉络</a>
+      <a href="#timeline">发展时间线</a>
       <a href="#order">阅读建议</a>
     </nav>
   </div>
@@ -629,7 +664,7 @@ td b{color:var(--ink)}
       <tr><td>主要答案</td><td>调控改写＋文化爆发；光明与阴暗同源</td><td>环境禀赋（物种＋轴线）经正反馈放大</td><td><b>虚构故事</b>支撑大规模合作；三次革命＋进步悖论</td><td>生物即算法、智能与意识<b>大分离</b>、<b>数据主义</b>或取代人文主义</td><td>三大挑战跨国界；<b>清晰见解</b>、谦逊与教育 4C 是个人锚点</td><td>古 DNA 实证<b>基因流动</b>：非非洲现代人含 1%–4% 尼安德特人基因，另发现丹尼索瓦人</td></tr>
       <tr><td>关键概念</td><td>第三种黑猩猩、隐蔽排卵、祖母效应、自毁临界</td><td>耶利之问、终极因/近因、大陆轴线、最优分裂</td><td>虚构故事、认知革命、农业骗局、承认无知</td><td>生物即算法、无用阶级、大分离、数据主义</td><td>黑入人类、后真相、全球合作、教育 4C、冥想</td><td>古基因组学、污染控制、线粒体 vs 核 DNA、基因流动、适应性渗入</td></tr>
       <tr><td>结构</td><td>五部 · 19 章</td><td>四部 · 19 章</td><td>四部 · 20 章（＋后记）</td><td>三部 · 11 章（含第 1 章引子）</td><td>五部 · 21 章（＋引言）</td><td>23 章（＋前言后记，科研回忆录）</td></tr>
-      <tr><td>共同立场</td><td colspan="6"><b>反种族/基因优越论、反目的论</b>：用演化生物学＋人类学＋地理＋考古＋古基因组＋科技的跨学科实证，把「理所当然」的格局还原成可追溯的因果链。赫拉利明确自陈受戴蒙德《枪炮、病菌与钢铁》启发；帕博的基因组实证则直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说。</b></td></tr>
+      <tr><td>共同立场</td><td colspan="6"><b>反种族/基因优越论、反目的论</b>：用演化生物学＋人类学＋地理＋考古＋古基因组＋科技的跨学科实证，把「理所当然」的格局还原成可追溯的因果链。赫拉利明确自陈受戴蒙德《枪炮、病菌与钢铁》启发；帕博的基因组实证则直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说。</td></tr>
     </table></div>
   </section>
 
@@ -648,9 +683,52 @@ td b{color:var(--ink)}
     <p style="font-size:12.8px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>。戴蒙德的《崩溃》（2005）补上「社会选择」，赫拉利的《未来简史》《今日简史》接着追问「智人之后」与「此时此地」——这套合集的共同底色是：<b>不靠目的论与优越论，而靠可检验的证据还原因果；看清，才谈得上选择。</b></p>
   </section>
 
+  <!-- TIMELINE -->
+  <section class="sec" id="timeline">
+    <div class="sec-h"><span class="k">07</span><h2>人类发展时间线 · 从人猿分道到当下</h2></div>
+    <p class="sec-sub">从人支与黑猩猩支的共同祖先分离、各赴不同环境那一刻起，把六本书里的人类发展串成一条连续时间轴。<b>所有年代与事件均出自这六本书，不增书外内容</b>，每个节点标注出处；同一事件在不同书中有不同视角或后续订正的，一并标出。</p>
+    <div class="tl-key">
+      <span><i style="background:var(--ochre)"></i>《第三种黑猩猩》</span>
+      <span><i style="background:var(--umber)"></i>《尼安德特人》</span>
+      <span><i style="background:var(--red)"></i>《人类简史》</span>
+      <span><i style="background:var(--teal)"></i>《枪炮、病菌与钢铁》</span>
+      <span><i style="background:var(--indigo)"></i>《未来简史》</span>
+      <span><i style="background:var(--moss)"></i>《今日简史》</span>
+    </div>
+    <div class="tl">
+
+      <div class="tl-era">一 · 人猿分道：各自走进不同环境 <span>物种起点</span></div>
+      <div class="tl-item c1"><div class="tl-when">约 600–800 万年前<small>共同祖先分离</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>人猿分道扬镳</h4><p>人类与黑猩猩、倭黑猩猩的<b>共同祖先分离</b>——并非「当时已是人族」，而是分化之后才产生人支与黑猩猩支，两支自此各赴不同环境、各自演化；基因只差约 <b>1.6%</b>，结局却截然不同。</p><span class="tl-src">《第三种黑猩猩》第 1–2 章</span></div></div>
+      <div class="tl-item c1"><div class="tl-when">约 400 万年前<small>南方古猿</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>直立行走</h4><p>南方古猿双足直立，解放双手，为工具与脑容量扩张铺路。</p><span class="tl-src">《第三种黑猩猩》时间锚点</span></div></div>
+      <div class="tl-item c1"><div class="tl-when">约 250 万年前起<small>「大跃进」</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>石器、用火与协作狩猎</h4><p>工具制造、用火与协作狩猎推动文化爆发，也是同类暴力被技术放大的起点——光明与阴暗同源。</p><span class="tl-src">《第三种黑猩猩》第 2 章</span></div></div>
+
+      <div class="tl-era">二 · 走出非洲：与古人类相遇、混血 <span>智人崛起</span></div>
+      <div class="tl-item c3"><div class="tl-when">约前 100000 年<small>多属并存</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>六种人属并存</h4><p>智人、尼安德特人、直立人、弗洛勒斯人等共存；智人尚是非洲一隅的弱势族群。</p><span class="tl-src">《人类简史》第 1 章</span></div></div>
+      <div class="tl-item c3"><div class="tl-when">约前 70000 年<small>认知革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>虚构故事登场</h4><p>语言能力跃迁，智人能集体想象并大规模灵活协作，开始走出非洲、扩散各洲。</p><span class="tl-src">《人类简史》第 2 章</span></div></div>
+      <div class="tl-item c6"><div class="tl-when">约 5–7 万年前<small>基因交流</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>与尼安德特人相遇并混血</h4><p>智人出非洲后在欧亚与尼安德特人交配，非洲以外现代人留存约 <b>1%–4%</b> 其基因。<b>这一手实证订正了《第三种黑猩猩》「尼安德特人未混血」的旧说</b>——完全替代不成立，而是同化。</p><span class="tl-src">《尼安德特人》第 18、19、21 章</span></div></div>
+      <div class="tl-item c3"><div class="tl-when">约前 45000 年<small>扩散各洲</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>抵达澳洲与欧洲，「人类洪水」</h4><p>智人扩散所至，当地大型动物群与尼安德特人相继消失，生态清洗席卷各洲。</p><span class="tl-src">《人类简史》第 4 章</span></div></div>
+
+      <div class="tl-era">三 · 农业与文明：各大陆分野拉大 <span>权力版图成形</span></div>
+      <div class="tl-item c2"><div class="tl-when">约前 11000 年<small>同一起跑线</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>各大洲皆为狩猎采集</h4><p>末次冰期结束，美洲、澳洲大型动物相继灭绝，可驯化物种储备被提前削薄。</p><span class="tl-src">《枪炮、病菌与钢铁》第 1 章</span></div></div>
+      <div class="tl-item c3"><div class="tl-when">约前 10000 / 9000 年起<small>农业革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>农业兴起：「福兮祸之倚」与「史上最大骗局」</h4><p>新月沃地率先驯化小麦、大麦、豆类与羊牛猪山羊，东西向轴线推动扩散；定居、盈余与人口暴涨催生等级、文字与国家，<b>个体却更辛劳</b>。同一场革命，戴蒙德称「福兮祸之倚」，赫拉利称「史上最大骗局」；《第三种黑猩猩》亦以第 10 章收束这一转折。</p><span class="tl-src">《人类简史》第 5–6 章</span><span class="tl-src">《枪炮、病菌与钢铁》第 4–7、10 章</span><span class="tl-src">《第三种黑猩猩》第 10 章</span></div></div>
+      <div class="tl-item c2"><div class="tl-when">约前 3000–1000 年<small>盈余溢出</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>文字、城市、国家与瘟疫</h4><p>粮食盈余养出工匠、祭司、官僚与常备军；密集人畜共居催生天花、麻疹等传染病，欧亚反复洗礼逐步积累免疫。</p><span class="tl-src">《枪炮、病菌与钢铁》第 11–14 章</span></div></div>
+      <div class="tl-item c3"><div class="tl-when">前 3000 年—公元 1500 年<small>融合统一</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>金钱、帝国、宗教编织「全球帝国」雏形</h4><p>货币、帝国与普世宗教把分散社会逐步打通为单一互联世界，历史朝统一方向推进。</p><span class="tl-src">《人类简史》第 9–13 章</span></div></div>
+      <div class="tl-item c2"><div class="tl-when">1492 / 1532 年<small>两个半球碰撞</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>哥伦布抵新大陆 · 卡哈马卡</h4><p>旧大陆病菌先行登陆，美洲原住民一个多世纪内锐减约 90%–95%；1532 年皮萨罗 168 人俘获印加皇帝阿塔瓦尔帕，「枪炮、病菌与钢铁」三要素同台，回答了「耶利之问」。</p><span class="tl-src">《枪炮、病菌与钢铁》第 3、18 章</span></div></div>
+
+      <div class="tl-era">四 · 科学革命到当下：力量反过来叩问人自身 <span>进步与代价</span></div>
+      <div class="tl-item c3"><div class="tl-when">约 1500 年起<small>科学革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>承认无知 · 工业巨轮</h4><p>科学与帝国、资本结盟，哥伦布大交换打通全球，永续革命启动，直至基因与 AI 让人类逼近「变成神」的门槛。</p><span class="tl-src">《人类简史》第 14–20 章</span></div></div>
+      <div class="tl-item c4"><div class="tl-when">21 世纪初<small>旧敌退场</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>人文主义登顶</h4><p>饥荒、瘟疫、战争被压制，人类首次有余力追求永生、快乐与神性；个人自由、人权与主观幸福感成为全球共识语言。</p><span class="tl-src">《未来简史》第 1–8 章</span></div></div>
+      <div class="tl-item c4"><div class="tl-when">2016 年<small>现实注脚</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>AlphaGo 4:1 胜李世石</h4><p>成为「无用阶级」与智能／意识分离论最著名的现实注脚，算法开始逼近人的认知工作。</p><span class="tl-src">《未来简史》第 9–10 章</span></div></div>
+      <div class="tl-item c5"><div class="tl-when">2018 年<small>当下抉择</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>三大跨国挑战与后真相</h4><p>科技颠覆、生态崩溃、核战争皆跨越国界，民族主义与文化认同把人切成对立方，后真相放大认知迷雾——旧故事失效，落回教育 4C、谦逊与观察自我。</p><span class="tl-src">《今日简史》第 1–11、17–21 章</span></div></div>
+      <div class="tl-item c4"><div class="tl-when">书中推演 · 非预言<small>开放结局</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>大分离与数据主义？——故事还没写完</h4><p>若信息效率成为最高价值，可能出现「无用阶级」与「神人」分化、价值从人转向「信数据得永生」的数据主义。<b>赫拉利自陈这不是预言</b>：同样的科技可长出截然不同的社会，选择权仍在人手里。</p><span class="tl-src">《未来简史》第 9–12 章</span><span class="tl-src">《今日简史》第 18–21 章</span></div></div>
+
+    </div>
+    <div class="tl-note"><b>关于这条时间线的三条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；③ <b>已发生与推演分开</b>——末节点为赫拉利的趋势判断而非确定日程。全部年代与论断均可点击对应书卡进入精读页核验。</div>
+  </section>
+
   <!-- ORDER -->
   <section class="sec" id="order" style="border-bottom:none">
-    <div class="sec-h"><span class="k">07</span><h2>怎么读</h2></div>
+    <div class="sec-h"><span class="k">08</span><h2>怎么读</h2></div>
     <div class="order">
       <div class="ocard"><h3>先读哪一本？</h3><ol>
         <li><b>想知道「基因里留着谁的痕迹」</b> → 《尼安德特人》，第 16–18 章「基因流动」是全书高潮。</li>
